@@ -1,0 +1,11 @@
+name: My Github Actions Workflow #workflow name
+on: [push] # trigger on pussh
+
+jobs: #jobs
+  testing_github: #job 1
+    runs-on: ubuntu-latest # runner
+    steps: #steps
+      - name: Hello #step one name
+        run: echo "Hello, Github Actions"
+      - name: Display repo name #step 2 name
+        run: echo "this workflow is running in ${{github.repository}}"
